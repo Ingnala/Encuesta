@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Encuesta Ingnala</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        /* RESET Y ESTILOS GENERALES */
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+            color: #333333;
+            line-height: 1.6;
+        }
+
+        .email-container {
+            max-width: 600px;
+            margin: 20px auto;
+            background-color: #ffffff;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+            overflow: hidden;
+        }
+
+        /* HEADER (Logotipo) */
+        .header {
+            background-color: #e30513;
+        }
+
+        /* --- NUEVO ESTILO PARA EL LOGO --- */
+        .logo-img {
+            max-width: 200px; 
+            height: auto;
+            display: block;
+            margin: 0 auto;
+            padding: 10px;
+        }
+
+        .header h1 {
+            color: #ffffff;
+            margin: 0;
+            font-style: italic;
+            font-size: 32px;
+            letter-spacing: 1px;
+            font-weight: 800;
+        }
+
+        /* IMAGEN HÉROE */
+        .hero-image {
+            width: 100%;
+            height: auto;
+            display: block;
+            background-color: #1a1a1a;
+        }
+
+        /* CUERPO DEL TEXTO */
+        .content {
+            padding: 10px 30px;
+            text-align: center;
+        }
+
+        .text-body {
+            font-size: 16px;
+            color: #111;
+            margin-bottom: 30px;
+        }
+
+        /* BOTÓN */
+        .btn-container {
+            margin: 35px 0;
+        }
+
+        .btn {
+            background-color: #e30513;
+            color: #ffffff !important;
+            text-decoration: none;
+            padding: 12px 30px;
+            font-weight: bold;
+            font-size: 16px;
+            border-radius: 2px;
+            display: inline-block;
+            transition: background 0.3s;
+        }
+
+        .btn:hover {
+            background-color: #c20410; 
+        }
+
+        /* SECCIÓN INFERIOR */
+        .sign-off {
+            margin-top: 10px;
+        }
+
+        .sign-off h3 {
+            font-size: 20px;
+            margin: 0 0 5px 0;
+            color: #000;
+        }
+
+        .sign-off p {
+            margin: 0;
+            font-size: 14px;
+            color: #555;
+        }
+
+        .contact-info {
+            margin-top: 15px; 
+            font-size: 14px;
+            color: #000;
+        }
+
+        .contact-info span {
+            margin: 0 10px;
+            white-space: nowrap;
+        }
+        
+        .contact-info i {
+            color: #e30513;
+            margin-right: 5px;
+        }
+        
+        .contact-info a {
+            color: #000;
+            text-decoration: none;
+        }
+
+        /* FOOTER */
+        .footer {
+            background-color: #e30513;
+            color: #ffffff;
+            text-align: center;
+            padding: 15px;
+            font-size: 14px;
+            font-weight: bold;
+        }
+
+        .footer a {
+            color: #ffffff;
+            text-decoration: none;
+        }
+
+
+
+
+        /* RESPONSIVE */
+        @media (max-width: 600px) {
+            .content {
+                padding: 20px;
+            }
+            .contact-info span {
+                display: block;
+                margin: 10px 0;
+            }
+            .separator {
+                display: none; /* Oculta la barra vertical en móviles */
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="email-container">
+        
+        <div class="header">
+            <img src="https://raw.githubusercontent.com/Ingnala/CambioTel/main/logo_ingnala.png" 
+                 alt="Logo Ingnala" 
+                 class="logo-img">
+        </div>
+
+        <img src="https://raw.githubusercontent.com/Ingnala/CambioTel/refs/heads/main/Foto%20Encuesta.png" 
+             alt="Calificación de satisfacción" 
+             class="hero-image">
+
+        <div class="content">
+            <p class="text-body">
+                Te invitamos a completar una breve encuesta para ayudarnos a 
+                <strong>identificar oportunidades</strong> de mejorar y seguir ofreciendo el 
+                <strong>servicio premium</strong> que vos te mereces....
+            </p>
+
+            <div class="btn-container">
+                <a href="https://docs.google.com/forms/d/e/1FAIpQLSekGsM6kiaWoYTCeEHJXfvcxI73TTswgdxsCREnhC34HENGsQ/viewform?usp=sharing&ouid=108255095182067093359" class="btn">Ver Encuesta</a>
+            </div>
+
+            <div class="sign-off">
+                <h3>¡Tu opinión nos interesa!</h3>
+                <p>Equipo Ingnala</p>
+            </div>
+
+            <div class="contact-info">
+                <span>
+                    <i class="fa-brands fa-whatsapp"></i> <strong>11 3775-4815</strong>
+                </span>
+                <span class="separator">|</span>
+                <span>
+                    <i class="fa-regular fa-envelope"></i> 
+                    <a href="mailto:ventas@ingnala.com.ar"><strong>ventas@ingnala.com.ar</strong></a>
+                </span>
+            </div>
+        </div>
+
+        <div class="footer">
+            <a href="http://www.ingnala.com.ar" target="_blank">www.ingnala.com.ar</a>
+        </div>
+
+    </div>
+
+</body>
+</html>
